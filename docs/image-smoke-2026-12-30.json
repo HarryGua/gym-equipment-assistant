@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0.0",
+  "run_at": "2026-12-30T09:52:47.049Z",
+  "case_file": "tests/image-cases.actual.json",
+  "metric": "top3 by default; expected labels never included in resolver input; lexical retrieval only, not standalone image recognition",
+  "guide_flow": "after resolution only; expected ID may be used as explicit manual correction and is reported separately",
+  "total": 3,
+  "passed": 1,
+  "failed": 2,
+  "results": [
+    {
+      "id": "leg-press-001",
+      "image": "tests/images/leg-press-001.jpg",
+      "sha256": "ea0174df7017487de2378255b4cfa61ef60f9402b89e2be6bd0d7669f4c942fc",
+      "source_found": true,
+      "source_hash_verified": true,
+      "expected_equipment_ids": [
+        "leg_press"
+      ],
+      "observation_used": {
+        "name": "leg press"
+      },
+      "status": "matched",
+      "candidate_ids": [
+        "leg_press",
+        "seated_chest_press"
+      ],
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "needs_user_confirmation": false,
+      "passed": true,
+      "guide_flow": {
+        "selected_equipment_id": "leg_press",
+        "selection": "expected_present_in_candidates",
+        "quick_step_count": 5,
+        "guide_status": "draft",
+        "reference_count": 4,
+        "verified_specific_count": 1,
+        "first_reference_url": "https://www.acefitness.org/resources/everyone/exercise-library/154/seated-leg-press/"
+      },
+      "review_notes": "observation.name 来自本地 CLIP top-1，不是人工看图，也不是来源标题。"
+    },
+    {
+      "id": "lat-pulldown-001",
+      "image": "tests/images/lat-pulldown-001.jpg",
+      "sha256": "6a4b26885641cdecd0078ce5e093761d66e30729af475b37ea2c8a4620db6a92",
+      "source_found": true,
+      "source_hash_verified": true,
+      "expected_equipment_ids": [
+        "lat_pulldown"
+      ],
+      "observation_used": {
+        "name": "barbell"
+      },
+      "status": "matched",
+      "candidate_ids": [
+        "barbell",
+        "weight_plate",
+        "dip_station"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "needs_user_confirmation": false,
+      "passed": false,
+      "guide_flow": {
+        "selected_equipment_id": "lat_pulldown",
+        "selection": "manual_correction_after_candidate_miss",
+        "quick_step_count": 5,
+        "guide_status": "draft",
+        "reference_count": 4,
+        "verified_specific_count": 1,
+        "first_reference_url": "https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/"
+      },
+      "review_notes": "observation.name 来自本地 CLIP top-1，不是人工看图，也不是来源标题。"
+    },
+    {
+      "id": "chest-press-001",
+      "image": "tests/images/chest-press-001.jpg",
+      "sha256": "1bc1766d968660929cf80e32770aeca0dc2ee7ee66ad992d661a7c80d8dcf235",
+      "source_found": true,
+      "source_hash_verified": true,
+      "expected_equipment_ids": [
+        "seated_chest_press"
+      ],
+      "observation_used": {
+        "name": "adjustable bench"
+      },
+      "status": "matched",
+      "candidate_ids": [
+        "adjustable_bench",
+        "flat_bench",
+        "dumbbell"
+      ],
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "needs_user_confirmation": false,
+      "passed": false,
+      "guide_flow": {
+        "selected_equipment_id": "seated_chest_press",
+        "selection": "manual_correction_after_candidate_miss",
+        "quick_step_count": 5,
+        "guide_status": "draft",
+        "reference_count": 4,
+        "verified_specific_count": 1,
+        "first_reference_url": "https://www.acefitness.org/resources/everyone/exercise-library/188/seated-chest-press/"
+      },
+      "review_notes": "observation.name 来自本地 CLIP top-1，不是人工看图，也不是来源标题。"
+    }
+  ]
+}

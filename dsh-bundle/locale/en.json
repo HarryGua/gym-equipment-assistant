@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Gym equipment assistant",
+    "description": "Local MCP tools for equipment candidates, beginner setup and safety guides, and references. Ambiguous results require confirmation.",
+    "detail": "docs/DETAIL.md"
+  }
+}

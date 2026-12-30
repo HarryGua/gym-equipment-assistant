@@ -1,0 +1,140 @@
+{
+  "schema_version": "1.0.0",
+  "format": "OpenAI-compatible tools array; adapt URL/body wrapping for other model providers",
+  "endpoint": "POST https://YOUR_DOMAIN/v1/tools/<tool_name>",
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "resolve_equipment",
+        "description": "根据 AI 从图片读取的名称、品牌、型号、OCR 与外观特征返回最多 3 个器械候选。match_score 不是识别置信度；不确定时必须让用户确认或补拍。",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "description": "视觉模型或用户读出的器械名称，不确定时不要编造",
+              "type": "string",
+              "maxLength": 200
+            },
+            "brand": {
+              "description": "铭牌品牌；仅保留查询信息，首版不做品牌型号推断",
+              "type": "string",
+              "maxLength": 100
+            },
+            "model": {
+              "description": "铭牌型号；只有命中已收录关键词时才参与匹配",
+              "type": "string",
+              "maxLength": 150
+            },
+            "ocr_text": {
+              "description": "铭牌或机身说明牌上的 OCR 原文",
+              "type": "string",
+              "maxLength": 2000
+            },
+            "visual_features": {
+              "description": "实际观察到的结构、轨迹、座椅、钢线、压垫等特征",
+              "maxItems": 12,
+              "type": "array",
+              "items": {
+                "type": "string",
+                "maxLength": 300
+              }
+            },
+            "limit": {
+              "description": "最多候选数，默认 3，最多 3",
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 3
+            }
+          }
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "get_equipment_guide",
+        "description": "按已确认 equipment_id 获取 full、quick、setup 或 safety 新手指南。返回内容为未经教练审核的草稿，不得自行补充重量、次数或型号安全锁。",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "equipment_id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80,
+              "description": "resolve_equipment 返回的稳定器械 ID，例如 leg_press"
+            },
+            "mode": {
+              "default": "full",
+              "type": "string",
+              "enum": [
+                "full",
+                "quick",
+                "setup",
+                "safety"
+              ]
+            },
+            "locale": {
+              "default": "zh-CN",
+              "description": "请求语言；当前正文仅中文，英文请求会明确标注未翻译",
+              "type": "string",
+              "enum": [
+                "zh-CN",
+                "en"
+              ]
+            }
+          },
+          "required": [
+            "equipment_id"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "find_references",
+        "description": "按器械、语言、类型和核实状态返回参考资料。is_search_entry=true 的结果只是搜索入口，不是已核实视频或手册。",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "equipment_id": {
+              "description": "器械 ID；省略时查询全库",
+              "type": "string",
+              "maxLength": 80
+            },
+            "language": {
+              "description": "语言前缀，如 zh-CN 或 en",
+              "type": "string",
+              "maxLength": 20
+            },
+            "type": {
+              "type": "string",
+              "enum": [
+                "video",
+                "manual",
+                "web",
+                "search"
+              ]
+            },
+            "verified_only": {
+              "default": false,
+              "description": "仅返回曾实际访问核实的具体链接",
+              "type": "boolean"
+            },
+            "include_search_entries": {
+              "default": true,
+              "type": "boolean"
+            },
+            "limit": {
+              "default": 20,
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "model": "Xenova/clip-vit-base-patch32",
+  "method": "zero-shot image classification over all equipment English labels; softmax scores are model scores, not resolver match_score",
+  "results": [
+    {
+      "image": "tests/images/leg-press-001.jpg",
+      "expected_equipment_ids": [
+        "leg_press"
+      ],
+      "top": [
+        {
+          "equipment_id": "leg_press",
+          "label": "leg press",
+          "score": 0.3982376456260681
+        },
+        {
+          "equipment_id": "adjustable_bench",
+          "label": "adjustable bench",
+          "score": 0.13742396235466003
+        },
+        {
+          "equipment_id": "assisted_pullup",
+          "label": "assisted pull-up machine",
+          "score": 0.09148213267326355
+        },
+        {
+          "equipment_id": "rowing_machine",
+          "label": "rowing machine",
+          "score": 0.05699506774544716
+        },
+        {
+          "equipment_id": "weight_plate",
+          "label": "weight plate",
+          "score": 0.04573825001716614
+        }
+      ]
+    },
+    {
+      "image": "tests/images/lat-pulldown-001.jpg",
+      "expected_equipment_ids": [
+        "lat_pulldown"
+      ],
+      "top": [
+        {
+          "equipment_id": "barbell",
+          "label": "barbell",
+          "score": 0.08261579275131226
+        },
+        {
+          "equipment_id": "shoulder_press",
+          "label": "shoulder press",
+          "score": 0.07261590659618378
+        },
+        {
+          "equipment_id": "assisted_pullup",
+          "label": "assisted pull-up machine",
+          "score": 0.06511780619621277
+        },
+        {
+          "equipment_id": "pull_up_bar",
+          "label": "pull-up bar",
+          "score": 0.05717075616121292
+        },
+        {
+          "equipment_id": "stability_ball",
+          "label": "stability ball",
+          "score": 0.054801858961582184
+        }
+      ]
+    },
+    {
+      "image": "tests/images/chest-press-001.jpg",
+      "expected_equipment_ids": [
+        "seated_chest_press"
+      ],
+      "top": [
+        {
+          "equipment_id": "adjustable_bench",
+          "label": "adjustable bench",
+          "score": 0.28100767731666565
+        },
+        {
+          "equipment_id": "dumbbell",
+          "label": "dumbbell",
+          "score": 0.08751827478408813
+        },
+        {
+          "equipment_id": "biceps_curl_machine",
+          "label": "biceps curl machine",
+          "score": 0.06639979779720306
+        },
+        {
+          "equipment_id": "assisted_pullup",
+          "label": "assisted pull-up machine",
+          "score": 0.06268645823001862
+        },
+        {
+          "equipment_id": "calf_raise",
+          "label": "calf raise machine",
+          "score": 0.06120794266462326
+        }
+      ]
+    }
+  ]
+}

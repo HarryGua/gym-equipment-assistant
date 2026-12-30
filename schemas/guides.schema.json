@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.gym-assistant/schemas/guides.schema.json",
+  "title": "Equipment guide database",
+  "type": "object",
+  "required": ["schema_version", "updated_at", "guides"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "updated_at": { "type": "string", "format": "date" },
+    "guides": { "type": "array", "items": { "$ref": "#/$defs/guide" } }
+  },
+  "$defs": {
+    "mistake": {
+      "type": "object",
+      "required": ["mistake", "correction"],
+      "additionalProperties": false,
+      "properties": {
+        "mistake": { "type": "string", "minLength": 1 },
+        "correction": { "type": "string", "minLength": 1 }
+      }
+    },
+    "guide": {
+      "type": "object",
+      "required": ["id", "equipment_id", "level", "detail_level", "summary", "target_areas", "setup", "start_position", "movement", "common_mistakes", "finish_and_exit", "quick_steps", "safety_notes", "stop_signals", "reference_ids", "source_ids", "content_origin", "status", "version", "updated_at"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+        "equipment_id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+        "level": { "const": "beginner" },
+        "detail_level": { "enum": ["full", "basic"] },
+        "summary": { "type": "string" },
+        "target_areas": { "type": "array", "items": { "type": "string" } },
+        "setup": { "type": "array", "items": { "type": "string" } },
+        "start_position": { "type": "array", "items": { "type": "string" } },
+        "movement": { "type": "array", "items": { "type": "string" } },
+        "common_mistakes": { "type": "array", "items": { "$ref": "#/$defs/mistake" } },
+        "finish_and_exit": { "type": "array", "items": { "type": "string" } },
+        "quick_steps": { "type": "array", "minItems": 3, "items": { "type": "string" } },
+        "safety_notes": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "stop_signals": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "reference_ids": { "type": "array", "items": { "type": "string" } },
+        "source_ids": { "type": "array", "items": { "type": "string" } },
+        "content_origin": { "type": "string" },
+        "reviewer": { "type": ["string", "null"] },
+        "reviewed_at": { "type": ["string", "null"] },
+        "status": { "enum": ["draft", "reviewed", "verified"] },
+        "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+        "updated_at": { "type": "string", "format": "date" }
+      }
+    }
+  }
+}

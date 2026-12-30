@@ -1,0 +1,39 @@
+{
+  "name": "gym-equipment-assistant",
+  "version": "0.2.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "description": "受控的健身器械身份、新手指南与参考资料 MCP 知识库",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --import tsx --test tests/core.test.ts tests/mcp.test.ts tests/http.test.ts",
+    "test:images": "node --import tsx tests/image-smoke.ts",
+    "test:images:flow": "node --import tsx tests/image-smoke.ts --guideFlow",
+    "vision:images": "node --import tsx scripts/vision-classify.ts",
+    "validate:data": "node --import tsx scripts/validate-data.ts",
+    "export:tools": "node --import tsx scripts/export-function-tools.ts",
+    "install:local": "node --import tsx scripts/install.ts",
+    "package:release": "node --import tsx scripts/package-release.ts",
+    "cli": "node --import tsx src/cli.ts",
+    "mcp": "node --import tsx src/mcp-server.ts",
+    "start": "node dist/src/mcp-server.js",
+    "start:http": "node dist/src/http-server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "zod": "^4.3.5"
+  },
+  "devDependencies": {
+    "@huggingface/transformers": "^4.4.0",
+    "@types/node": "^22.19.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

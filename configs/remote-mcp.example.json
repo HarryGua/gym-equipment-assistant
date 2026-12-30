@@ -1,0 +1,7 @@
+{
+  "url": "https://your-domain.example.com/mcp",
+  "headers": {
+    "Authorization": "Bearer replace-with-production-token"
+  },
+  "note": "仅为通用示例；不同客户端字段名和远程 MCP/OAuth 支持不同。当前尚未部署此公网地址。"
+}

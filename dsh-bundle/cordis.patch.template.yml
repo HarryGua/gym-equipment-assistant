@@ -1,0 +1,14 @@
+- insert:
+    - id: gym-equipment-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: gym_equipment
+        transport: stdio
+        command: __NODE_COMMAND__
+        args:
+          - __MCP_ENTRY__
+        cwd: __PROJECT_ROOT__
+        env:
+          GYM_DATA_DIR: __DATA_DIR__
+          GYM_SCHEMA_DIR: __SCHEMA_DIR__
+        failOnStartupError: true

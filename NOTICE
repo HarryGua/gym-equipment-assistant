@@ -1,0 +1,19 @@
+Gym Equipment Assistant / 健身器械 AI 助手
+Copyright 2026 The project contributors.
+
+Unless otherwise noted, source code in this project is licensed under the
+Apache License, Version 2.0. See LICENSE.
+
+Versioned structured JSON under data/ is made available under the Creative
+Commons Attribution 4.0 International License (CC BY 4.0). See DATA-LICENSE.md
+and LICENSES/CC-BY-4.0.txt. Generated guide/reference indexes contain the same
+underlying project data and are not a separate dataset.
+
+Third-party images recorded in tests/image-sources.json retain their own
+licenses and attribution requirements. They are not relicensed under CC BY 4.0
+by this project. External videos, manuals, web pages, product names and
+trademarks remain the property of their respective owners; links do not imply
+endorsement.
+
+The beginner guides are unreviewed draft general information, not medical,
+rehabilitation or individualized training advice.

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "note": "expected_equipment_ids 只用于评分，绝不会传给 resolve_equipment。复制为 tests/image-cases.json，填写实际观察后运行 npm run test:images。",
+  "cases": [
+    {
+      "id": "replace-with-image-id-1",
+      "image": "tests/images/example-01.jpg",
+      "expected_equipment_ids": ["leg_press"],
+      "accept_top3": true,
+      "observation": {
+        "name": "",
+        "ocr_text": "",
+        "visual_features": []
+      },
+      "review_notes": "实际查看图片后填写；不要根据 expected_equipment_ids 反填观察。"
+    },
+    {
+      "id": "replace-with-image-id-2",
+      "image": "tests/images/example-02.jpg",
+      "expected_equipment_ids": ["lat_pulldown"],
+      "accept_top3": true,
+      "observation": {
+        "name": "",
+        "ocr_text": "",
+        "visual_features": []
+      }
+    },
+    {
+      "id": "replace-with-image-id-3",
+      "image": "tests/images/example-03.jpg",
+      "expected_equipment_ids": ["seated_chest_press"],
+      "accept_top3": true,
+      "observation": {
+        "name": "",
+        "ocr_text": "",
+        "visual_features": []
+      }
+    }
+  ]
+}

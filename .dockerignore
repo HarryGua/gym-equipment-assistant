@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+.env
+.env.*
+!.env.example
+.models
+coverage
+tests/images
+tests/image-results.json
+tests/image-cases.actual.json
+tests/vision-results.json
+dsh-bundle
+*.log

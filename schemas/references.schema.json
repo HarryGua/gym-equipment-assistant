@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.gym-assistant/schemas/references.schema.json",
+  "title": "Equipment references database",
+  "type": "object",
+  "required": ["schema_version", "updated_at", "references"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "updated_at": { "type": "string", "format": "date" },
+    "references": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "equipment_id", "type", "platform", "title", "url", "language", "covers", "verified", "is_search_entry"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+          "equipment_id": { "type": ["string", "null"] },
+          "type": { "enum": ["video", "manual", "web", "search"] },
+          "platform": { "enum": ["bilibili", "youtube", "web", "manufacturer", "other"] },
+          "title": { "type": "string" },
+          "creator": { "type": "string" },
+          "url": { "type": "string", "format": "uri" },
+          "language": { "type": "string" },
+          "covers": { "type": "array", "items": { "type": "string" } },
+          "timestamp": { "type": "string" },
+          "verified": { "type": "boolean" },
+          "verified_at": { "type": ["string", "null"] },
+          "http_status": { "type": ["integer", "null"] },
+          "is_search_entry": { "type": "boolean" },
+          "notes": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "gym_equipment": {
+      "command": "/替换为本机 Node.js 22+ 可执行文件路径/node",
+      "args": ["/替换为项目绝对路径/dist/src/mcp-server.js"],
+      "cwd": "/替换为项目绝对路径",
+      "env": {
+        "GYM_DATA_DIR": "/替换为项目绝对路径/data",
+        "GYM_SCHEMA_DIR": "/替换为项目绝对路径/schemas"
+      }
+    }
+  }
+}

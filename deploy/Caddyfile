@@ -1,0 +1,10 @@
+{$DOMAIN} {
+	encode zstd gzip
+	reverse_proxy gym-api:3000 {
+		header_up X-Forwarded-For {remote_host}
+	}
+
+	header {
+		-Server
+	}
+}

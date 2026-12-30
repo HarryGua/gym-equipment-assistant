@@ -1,0 +1,445 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-30",
+  "equipment": [
+    {
+      "id": "leg_press",
+      "names": { "zh-CN": ["腿举机", "蹬腿机", "倒蹬机", "腿推举机"], "en": ["leg press", "leg press machine", "seated leg press"] },
+      "ocr_keywords": ["LEG PRESS", "LEG PRESS MACHINE"],
+      "visual_features": ["斜置或近水平的宽大踏板", "可滑动座椅和靠背", "两侧安全锁柄", "配重片或插销配重"],
+      "confusable_with": ["hack_squat", "smith_machine"],
+      "guide_id": "leg_press_beginner",
+      "detail_level": "full",
+      "category": "fixed_strength",
+      "summary": "以坐姿或仰姿蹬推固定轨迹踏板，主要训练股四头肌、臀大肌和腘绳肌。"
+    },
+    {
+      "id": "hack_squat",
+      "names": { "zh-CN": ["哈克深蹲机", "哈克机", "反向哈克深蹲"], "en": ["hack squat", "hack squat machine"] },
+      "ocr_keywords": ["HACK SQUAT", "HACK SQUAT MACHINE"],
+      "visual_features": ["站立式斜向滑轨", "双肩垫和背部支撑板", "双脚站立平台", "肩部或手部安全锁"],
+      "confusable_with": ["leg_press", "smith_machine"],
+      "guide_id": "hack_squat_beginner",
+      "detail_level": "basic",
+      "category": "fixed_strength"
+    },
+    {
+      "id": "lat_pulldown",
+      "names": { "zh-CN": ["高位下拉机", "高拉背训练器", "下拉训练器", "Lat 下拉机"], "en": ["lat pulldown", "lat pull down", "pulldown machine"] },
+      "ocr_keywords": ["LAT PULLDOWN", "LAT PULL DOWN", "PULLDOWN"],
+      "visual_features": ["头顶钢线和长横杆", "坐姿大腿压垫", "插销配重", "座椅下方或前方调节杆"],
+      "confusable_with": ["cable_crossover", "assisted_pullup", "seated_row"],
+      "guide_id": "lat_pulldown_beginner",
+      "detail_level": "full",
+      "category": "fixed_strength",
+      "summary": "通过头顶滑轮向下拉把手，主要训练背阔肌及其他背部肌群。"
+    },
+    {
+      "id": "seated_chest_press",
+      "names": { "zh-CN": ["坐姿推胸机", " chest press", "胸部推举机", "坐式推胸训练器"], "en": ["chest press", "seated chest press", "pec press machine"] },
+      "ocr_keywords": ["CHEST PRESS", "SEATED CHEST PRESS", "PEC PRESS"],
+      "visual_features": ["坐姿靠背和向前伸出的双侧推把", "推把与胸中部大致同高", "独立或联动推臂", "座椅高度调节"],
+      "confusable_with": ["shoulder_press", "pec_deck"],
+      "guide_id": "seated_chest_press_beginner",
+      "detail_level": "full",
+      "category": "fixed_strength",
+      "summary": "坐姿向前推动把手，主要训练胸大肌、三角肌前束和肱三头肌。"
+    },
+    {
+      "id": "seated_row",
+      "names": { "zh-CN": ["坐姿划船机", "坐姿划船训练器", "低位划船机", "划船拉力训练器"], "en": ["seated row", "seated cable row", "low row machine"] },
+      "ocr_keywords": ["SEATED ROW", "LOW ROW", "ROW MACHINE"],
+      "visual_features": ["身前低位钢线和把手", "坐姿脚踏板或胸垫", "向后拉动的把手", "插销配重"],
+      "confusable_with": ["lat_pulldown", "cable_crossover", "rowing_machine"],
+      "guide_id": "seated_row_beginner",
+      "detail_level": "full",
+      "category": "fixed_strength",
+      "summary": "坐姿将把手向躯干方向拉，主要训练背部肌群和肱二头肌；不同于有氧划船机。"
+    },
+    {
+      "id": "shoulder_press",
+      "names": { "zh-CN": ["肩推机", "坐姿肩推机", "肩部推举机", "推举训练器"], "en": ["shoulder press", "seated shoulder press", "overhead press machine"] },
+      "ocr_keywords": ["SHOULDER PRESS", "SHOULDER PRESS MACHINE"],
+      "visual_features": ["坐姿靠背和头部两侧推把", "推把起始约在肩部或耳朵附近", "向上推举的固定轨迹", "座椅高度调节"],
+      "confusable_with": ["seated_chest_press", "lat_pulldown"],
+      "guide_id": "shoulder_press_beginner",
+      "detail_level": "full",
+      "category": "fixed_strength",
+      "summary": "坐姿向上推动把手，主要训练三角肌，肱三头肌参与。"
+    },
+    {
+      "id": "leg_extension",
+      "names": { "zh-CN": ["腿屈伸机", "腿伸展机", "股四头肌训练器", "坐式伸腿机"], "en": ["leg extension", "knee extension machine", "quad extension"] },
+      "ocr_keywords": ["LEG EXTENSION", "KNEE EXTENSION"],
+      "visual_features": ["坐姿和小腿前方踝垫", "膝关节侧面与器械转轴对齐", "向前上方伸直膝盖", "靠背和踝垫位置可调"],
+      "confusable_with": ["leg_curl", "hip_abduction"],
+      "guide_id": "leg_extension_beginner",
+      "detail_level": "full",
+      "category": "fixed_strength",
+      "summary": "坐姿伸直膝关节抬起踝垫，主要训练股四头肌。"
+    },
+    {
+      "id": "leg_curl",
+      "names": { "zh-CN": ["腿弯举机", "腿屈曲机", "腘绳肌弯举机", "卧姿腿弯举机"], "en": ["leg curl", "lying leg curl", "seated leg curl", "hamstring curl"] },
+      "ocr_keywords": ["LEG CURL", "LYING LEG CURL", "SEATED LEG CURL"],
+      "visual_features": ["小腿后方踝垫", "俯卧或坐姿训练位", "屈膝将踝垫拉向臀部", "膝关节转轴对齐"],
+      "confusable_with": ["leg_extension", "glute_kickback"],
+      "guide_id": "leg_curl_beginner",
+      "detail_level": "full",
+      "category": "fixed_strength",
+      "summary": "通过屈膝拉动踝垫，主要训练腘绳肌；有俯卧和坐姿等结构。"
+    },
+    {
+      "id": "smith_machine",
+      "names": { "zh-CN": ["史密斯架", "史密斯机", "轨道杠铃架", "斯密斯机"], "en": ["smith machine", "smith rack"] },
+      "ocr_keywords": ["SMITH MACHINE", "SMITH"],
+      "visual_features": ["杠铃两端固定在垂直或倾斜导轨", "杠铃可转动挂钩", "多层安全挂钩或保护杠", "常配训练凳"],
+      "confusable_with": ["power_rack", "hack_squat"],
+      "guide_id": "smith_machine_beginner",
+      "detail_level": "full",
+      "category": "rack",
+      "summary": "沿固定轨道移动的杠铃装置，可用于深蹲、推胸、划船等；挂钩和安全止挡因型号而异。"
+    },
+    {
+      "id": "cable_crossover",
+      "names": { "zh-CN": ["龙门架", "绳索交叉训练器", "大飞鸟", "多功能拉力训练器", "双滑轮训练架"], "en": ["cable crossover", "functional trainer", "dual adjustable pulley", "cable machine"] },
+      "ocr_keywords": ["CABLE CROSSOVER", "FUNCTIONAL TRAINER", "DUAL ADJUSTABLE PULLEY"],
+      "visual_features": ["左右两个高位或可调滑轮立柱", "多根钢线和可更换把手", "插销配重或配重片", "滑轮高度和附件连接扣"],
+      "confusable_with": ["lat_pulldown", "seated_row", "assisted_pullup"],
+      "guide_id": "cable_crossover_beginner",
+      "detail_level": "full",
+      "category": "cable",
+      "summary": "可调节滑轮和附件的双钢线训练架，可完成推、拉、夹胸等多种动作。"
+    },
+    {
+      "id": "assisted_pullup",
+      "names": { "zh-CN": ["助力引体向上机", "辅助引体机", "引体向上助力器", "双杠臂屈伸助力机"], "en": ["assisted pull-up machine", "assisted chin-up", "pull-up assist machine"] },
+      "ocr_keywords": ["ASSISTED PULL UP", "ASSISTED CHIN", "PULLUP ASSIST"],
+      "visual_features": ["高位引体横杆", "跪垫或站板", "配重选择助力大小", "部分机型带双杠把手"],
+      "confusable_with": ["lat_pulldown", "pull_up_bar", "dip_station"],
+      "guide_id": "assisted_pullup_beginner",
+      "detail_level": "full",
+      "category": "fixed_strength"
+    },
+    {
+      "id": "pec_deck",
+      "names": { "zh-CN": ["蝴蝶机", "蝴蝶夹胸机", "坐姿扩胸训练器", "佩克登训练器"], "en": ["pec deck", "pec deck machine", "butterfly machine"] },
+      "ocr_keywords": ["PEC DECK", "BUTTERFLY", "PECK DECK"],
+      "visual_features": ["坐姿和两侧可向内合拢的摆臂", "前臂垫或竖握把", "靠背和座椅高度调节", "向前画弧夹胸"],
+      "confusable_with": ["rear_delt", "seated_chest_press", "cable_crossover"],
+      "guide_id": "pec_deck_beginner",
+      "detail_level": "basic",
+      "category": "fixed_strength"
+    },
+    {
+      "id": "rear_delt",
+      "names": { "zh-CN": ["反向蝴蝶机", "后束训练器", "三角肌后束飞鸟机", "反向飞鸟机"], "en": ["rear delt machine", "reverse pec deck", "rear deltoid fly machine"] },
+      "ocr_keywords": ["REAR DELT", "REAR DELTOID", "REVERSE PEC"],
+      "visual_features": ["常面向靠背坐姿", "双手握把向两侧后方展开", "与蝴蝶机相似但使用方向相反", "胸垫或靠背支撑"],
+      "confusable_with": ["pec_deck", "seated_row"],
+      "guide_id": "rear_delt_beginner",
+      "detail_level": "basic",
+      "category": "fixed_strength"
+    },
+    {
+      "id": "lateral_raise",
+      "names": { "zh-CN": ["侧平举机", "肩部侧平举训练器", "三角肌中束训练器"], "en": ["lateral raise machine", "side raise machine"] },
+      "ocr_keywords": ["LATERAL RAISE", "SIDE RAISE"],
+      "visual_features": ["坐姿且双臂位于身体两侧", "前臂外侧或肘部抵垫", "向两侧抬臂的固定轨迹", "座椅高度调节"],
+      "confusable_with": ["shoulder_press", "pec_deck"],
+      "guide_id": "lateral_raise_beginner",
+      "detail_level": "basic",
+      "category": "fixed_strength"
+    },
+    {
+      "id": "biceps_curl_machine",
+      "names": { "zh-CN": ["二头弯举机", "肱二头肌训练器", "牧师凳弯举机"], "en": ["biceps curl machine", "bicep curl machine", "preacher curl machine"] },
+      "ocr_keywords": ["BICEPS CURL", "BICEP CURL", "PREACHER CURL"],
+      "visual_features": ["肘部托垫和握持把手", "坐姿或站姿弯举轨迹", "座椅高度调节", "插销配重或加载片"],
+      "confusable_with": ["triceps_extension_machine", "lat_pulldown"],
+      "guide_id": "biceps_curl_machine_beginner",
+      "detail_level": "basic",
+      "category": "fixed_strength"
+    },
+    {
+      "id": "triceps_extension_machine",
+      "names": { "zh-CN": ["三头下压训练器", "肱三头肌伸展机", "三头肌训练机"], "en": ["triceps extension machine", "triceps press machine", "tricep pushdown machine"] },
+      "ocr_keywords": ["TRICEPS EXTENSION", "TRICEP PRESS", "TRICEPS PUSHDOWN"],
+      "visual_features": ["肘部支撑或固定位置", "向下或向前伸直手臂", "握把与钢线或摆臂相连", "座椅高度调节"],
+      "confusable_with": ["biceps_curl_machine", "lat_pulldown"],
+      "guide_id": "triceps_extension_machine_beginner",
+      "detail_level": "basic",
+      "category": "fixed_strength"
+    },
+    {
+      "id": "ab_crunch",
+      "names": { "zh-CN": ["卷腹机", "腹肌训练器", "坐姿卷腹机"], "en": ["ab crunch machine", "abdominal crunch machine"] },
+      "ocr_keywords": ["AB CRUNCH", "ABDOMINAL CRUNCH"],
+      "visual_features": ["坐姿和胸前或肩部阻力垫", "双手握把", "躯干向前屈曲", "座椅与阻力调节"],
+      "confusable_with": ["back_extension", "rotary_torso"],
+      "guide_id": "ab_crunch_beginner",
+      "detail_level": "basic",
+      "category": "fixed_strength"
+    },
+    {
+      "id": "back_extension",
+      "names": { "zh-CN": ["罗马椅", "背伸训练器", "山羊挺身架", "腰背伸展椅"], "en": ["back extension", "roman chair", "hyperextension bench"] },
+      "ocr_keywords": ["BACK EXTENSION", "ROMAN CHAIR", "HYPEREXTENSION"],
+      "visual_features": ["髋部前方软垫和踝部固定滚轴", "俯卧或近似水平姿势", "上半身可向下弯曲再抬起", "高度或角度调节"],
+      "confusable_with": ["leg_curl", "ab_crunch"],
+      "guide_id": "back_extension_beginner",
+      "detail_level": "basic",
+      "category": "fixed_strength"
+    },
+    {
+      "id": "rotary_torso",
+      "names": { "zh-CN": ["转体训练器", "躯干旋转机", "俄式转体机"], "en": ["rotary torso machine", "torso rotation machine"] },
+      "ocr_keywords": ["ROTARY TORSO", "TORSO ROTATION"],
+      "visual_features": ["坐姿且下肢可被固定", "肩胸或躯干两侧带动旋转", "旋转轨迹和幅度调节", "插销配重"],
+      "confusable_with": ["ab_crunch", "hip_abduction"],
+      "guide_id": "rotary_torso_beginner",
+      "detail_level": "basic",
+      "category": "fixed_strength"
+    },
+    {
+      "id": "hip_abduction",
+      "names": { "zh-CN": ["髋外展机", "腿部外展机", "大腿外侧训练器"], "en": ["hip abduction machine", "abductor machine"] },
+      "ocr_keywords": ["HIP ABDUCTION", "ABDUCTOR", "ABDUCTION"],
+      "visual_features": ["坐姿双腿放在两侧阻力垫内侧", "双腿向外打开", "靠背和起始幅度调节", "常与髋内收机外形接近"],
+      "confusable_with": ["hip_adduction", "leg_extension"],
+      "guide_id": "hip_abduction_beginner",
+      "detail_level": "basic",
+      "category": "fixed_strength"
+    },
+    {
+      "id": "hip_adduction",
+      "names": { "zh-CN": ["髋内收机", "腿部内收机", "大腿内侧训练器"], "en": ["hip adduction machine", "adductor machine"] },
+      "ocr_keywords": ["HIP ADDUCTION", "ADDUCTOR", "ADDUCTION"],
+      "visual_features": ["坐姿双腿放在两侧阻力垫外侧", "双腿由外向内合拢", "靠背和起始幅度调节", "常与髋外展机同系列"],
+      "confusable_with": ["hip_abduction", "leg_extension"],
+      "guide_id": "hip_adduction_beginner",
+      "detail_level": "basic",
+      "category": "fixed_strength"
+    },
+    {
+      "id": "glute_kickback",
+      "names": { "zh-CN": ["臀后踢训练器", "臀踢机", "绳索后踢机", "练臀机"], "en": ["glute kickback machine", "glute kickback", "hip extension machine"] },
+      "ocr_keywords": ["GLUTE KICKBACK", "HIP EXTENSION", "GLUTE MACHINE"],
+      "visual_features": ["站姿或跪姿以及脚掌或小腿阻力垫", "髋关节向后伸展", "胸部或手部支撑", "部分机型使用钢线踝带"],
+      "confusable_with": ["leg_curl", "cable_crossover", "back_extension"],
+      "guide_id": "glute_kickback_beginner",
+      "detail_level": "basic",
+      "category": "fixed_strength"
+    },
+    {
+      "id": "calf_raise",
+      "names": { "zh-CN": ["提踵机", "小腿训练器", "站姿提踵机", "坐姿提踵机"], "en": ["calf raise machine", "standing calf raise", "seated calf raise"] },
+      "ocr_keywords": ["CALF RAISE", "CALF MACHINE"],
+      "visual_features": ["前脚掌踩踏平台和脚跟悬空", "肩部、膝盖或背部阻力垫", "向上踮起脚跟", "安全卡扣或支撑"],
+      "confusable_with": ["hack_squat", "leg_press"],
+      "guide_id": "calf_raise_beginner",
+      "detail_level": "basic",
+      "category": "fixed_strength"
+    },
+    {
+      "id": "adjustable_bench",
+      "names": { "zh-CN": ["可调训练凳", "哑铃凳", "上斜凳", "下斜凳"], "en": ["adjustable bench", "incline bench", "decline bench"] },
+      "ocr_keywords": ["ADJUSTABLE BENCH", "INCLINE BENCH"],
+      "visual_features": ["靠背角度可调节", "独立座垫和支撑脚", "常与哑铃或史密斯架搭配", "底部移动轮或把手"],
+      "confusable_with": ["flat_bench", "smith_machine"],
+      "guide_id": "adjustable_bench_beginner",
+      "detail_level": "basic",
+      "category": "free_weight"
+    },
+    {
+      "id": "flat_bench",
+      "names": { "zh-CN": ["平凳", "卧推凳", "训练凳", "平板凳"], "en": ["flat bench", "bench", "workout bench"] },
+      "ocr_keywords": ["FLAT BENCH", "UTILITY BENCH"],
+      "visual_features": ["水平长坐垫和固定支脚", "没有可调靠背", "可用于卧推、坐姿哑铃动作或支撑", "高度通常低于卧推凳架"],
+      "confusable_with": ["adjustable_bench", "dip_station"],
+      "guide_id": "flat_bench_beginner",
+      "detail_level": "basic",
+      "category": "free_weight"
+    },
+    {
+      "id": "dumbbell",
+      "names": { "zh-CN": ["哑铃", "固定哑铃", "可调哑铃"], "en": ["dumbbell", "dumbbells", "adjustable dumbbell"] },
+      "ocr_keywords": ["DUMBBELL", "DB"],
+      "visual_features": ["短握杆两端有配重", "成对放置在哑铃架", "有固定重量或可调节结构", "常见橡胶或金属六角形端头"],
+      "confusable_with": ["kettlebell", "barbell", "weight_plate"],
+      "guide_id": "dumbbell_beginner",
+      "detail_level": "basic",
+      "category": "free_weight"
+    },
+    {
+      "id": "barbell",
+      "names": { "zh-CN": ["杠铃", "奥杆", "长杠铃杆"], "en": ["barbell", "olympic barbell", "bar"] },
+      "ocr_keywords": ["BARBELL", "OLYMPIC BAR"],
+      "visual_features": ["长直金属杆，两端可装杠铃片", "杆身有滚花和握距标记", "常配合深蹲架或卧推架", "需使用卡扣固定杠铃片"],
+      "confusable_with": ["ez_curl_bar", "trap_bar", "smith_machine"],
+      "guide_id": "barbell_beginner",
+      "detail_level": "basic",
+      "category": "free_weight"
+    },
+    {
+      "id": "ez_curl_bar",
+      "names": { "zh-CN": ["EZ 曲杆", "曲柄杠铃", "弯举杆", "小曲杆"], "en": ["EZ bar", "EZ curl bar", "curl bar"] },
+      "ocr_keywords": ["EZ CURL BAR", "EZ BAR"],
+      "visual_features": ["握把区域有多处弯折", "长度通常比标准杠铃短", "两端可装杠铃片", "常用于弯举和臂屈伸"],
+      "confusable_with": ["barbell", "trap_bar"],
+      "guide_id": "ez_curl_bar_beginner",
+      "detail_level": "basic",
+      "category": "free_weight"
+    },
+    {
+      "id": "kettlebell",
+      "names": { "zh-CN": ["壶铃", "壶铃球"], "en": ["kettlebell", "kettle bell"] },
+      "ocr_keywords": ["KETTLEBELL", "KB"],
+      "visual_features": ["球形或钟形配重上方有提手", "通常单个或成排摆放", "底部可平放", "提手与重心不同于哑铃"],
+      "confusable_with": ["dumbbell", "medicine_ball"],
+      "guide_id": "kettlebell_beginner",
+      "detail_level": "basic",
+      "category": "free_weight"
+    },
+    {
+      "id": "weight_plate",
+      "names": { "zh-CN": ["杠铃片", "配重片", "铁饼", "哑铃片"], "en": ["weight plate", "bumper plate", "barbell plate"] },
+      "ocr_keywords": ["WEIGHT PLATE", "BUMPER PLATE", "BARBELL PLATE", "PLATE LOADED"],
+      "visual_features": ["圆盘中央有杠杆孔径", "堆放于杠铃片架或加载在器械上", "标注重量单位 kg 或 lb", "有橡胶包胶、全胶或金属材质"],
+      "confusable_with": ["dumbbell", "barbell"],
+      "guide_id": "weight_plate_beginner",
+      "detail_level": "basic",
+      "category": "free_weight"
+    },
+    {
+      "id": "medicine_ball",
+      "names": { "zh-CN": ["药球", "重力球", "实心球"], "en": ["medicine ball", "weighted ball", "slam ball"] },
+      "ocr_keywords": ["MEDICINE BALL", "SLAM BALL"],
+      "visual_features": ["有重量的圆球", "表面常为橡胶或软质材料", "可能有握把或纹理", "不同于充气健身球"],
+      "confusable_with": ["stability_ball", "kettlebell"],
+      "guide_id": "medicine_ball_beginner",
+      "detail_level": "basic",
+      "category": "accessory"
+    },
+    {
+      "id": "stability_ball",
+      "names": { "zh-CN": ["健身球", "瑞士球", "瑜伽球", "平衡球"], "en": ["stability ball", "exercise ball", "swiss ball"] },
+      "ocr_keywords": ["STABILITY BALL", "EXERCISE BALL", "SWISS BALL"],
+      "visual_features": ["大型充气圆球", "重量很轻且可滚动", "常用于核心、平衡或伸展", "表面可能有防滑纹路"],
+      "confusable_with": ["medicine_ball"],
+      "guide_id": "stability_ball_beginner",
+      "detail_level": "basic",
+      "category": "accessory"
+    },
+    {
+      "id": "ab_wheel",
+      "names": { "zh-CN": ["健腹轮", "腹肌轮", "腹部滚轮"], "en": ["ab wheel", "ab roller", "abdominal wheel"] },
+      "ocr_keywords": ["AB WHEEL", "AB ROLLER"],
+      "visual_features": ["一个或两个轮子两侧带握把", "体积小、可在地面滚动", "常配套跪垫", "用于向前滚动的核心训练"],
+      "confusable_with": ["ab_crunch"],
+      "guide_id": "ab_wheel_beginner",
+      "detail_level": "basic",
+      "category": "accessory"
+    },
+    {
+      "id": "battle_rope",
+      "names": { "zh-CN": ["战绳", "战斗绳", "体能训练绳", "大绳"], "en": ["battle rope", "battling ropes", "training ropes"] },
+      "ocr_keywords": ["BATTLE ROPE", "TRAINING ROPE"],
+      "visual_features": ["粗长绳索，中部固定或两端握持", "常盘放或挂在架上", "通过交替挥动形成波浪", "用于体能和全身训练"],
+      "confusable_with": ["cable_crossover"],
+      "guide_id": "battle_rope_beginner",
+      "detail_level": "basic",
+      "category": "accessory"
+    },
+    {
+      "id": "trap_bar",
+      "names": { "zh-CN": ["六角杠铃", "陷阱杠", "六角杠", "菱形杠铃"], "en": ["trap bar", "hex bar"] },
+      "ocr_keywords": ["TRAP BAR", "HEX BAR"],
+      "visual_features": ["菱形或六边形框架围绕身体", "两侧有中立握把", "前端和后端装杠铃片", "常用于硬拉、农夫行走等"],
+      "confusable_with": ["barbell", "ez_curl_bar"],
+      "guide_id": "trap_bar_beginner",
+      "detail_level": "basic",
+      "category": "free_weight"
+    },
+    {
+      "id": "power_rack",
+      "names": { "zh-CN": ["深蹲架", "力量架", "杠铃架", "卧推架", "综合训练架"], "en": ["power rack", "squat rack", "squat cage", "half rack"] },
+      "ocr_keywords": ["POWER RACK", "SQUAT RACK", "HALF RACK"],
+      "visual_features": ["四根或多根立柱及调节孔", "杠铃挂钩和安全保护杆", "可配引体向上横杆", "没有史密斯机的固定轨道"],
+      "confusable_with": ["smith_machine", "cable_crossover"],
+      "guide_id": "power_rack_beginner",
+      "detail_level": "basic",
+      "category": "rack"
+    },
+    {
+      "id": "pull_up_bar",
+      "names": { "zh-CN": ["引体向上杆", "单杠", "高位单杠"], "en": ["pull-up bar", "pull up bar", "chin-up bar"] },
+      "ocr_keywords": ["PULL UP BAR", "CHIN UP BAR"],
+      "visual_features": ["高处水平横杆", "固定在支架、墙面或门框", "没有座椅和配重", "可配助力带或助力机"],
+      "confusable_with": ["assisted_pullup", "power_rack"],
+      "guide_id": "pull_up_bar_beginner",
+      "detail_level": "basic",
+      "category": "rack"
+    },
+    {
+      "id": "dip_station",
+      "names": { "zh-CN": ["双杠臂屈伸架", "双杠", "臂屈伸训练器"], "en": ["dip station", "parallel bars", "dip bars"] },
+      "ocr_keywords": ["DIP STATION", "DIP BARS", "PARALLEL BARS"],
+      "visual_features": ["两条平行握把", "高度足以让身体悬空", "可做臂屈伸或抬腿", "部分助力机也带相同握把"],
+      "confusable_with": ["assisted_pullup", "pull_up_bar"],
+      "guide_id": "dip_station_beginner",
+      "detail_level": "basic",
+      "category": "rack"
+    },
+    {
+      "id": "treadmill",
+      "names": { "zh-CN": ["跑步机", "走步机"], "en": ["treadmill", "running machine"] },
+      "ocr_keywords": ["TREADMILL"],
+      "visual_features": ["环形跑带和两侧扶手", "前方控制台与急停夹或安全钥匙", "速度和坡度调节", "较大的落地框架"],
+      "confusable_with": ["elliptical", "stationary_bike"],
+      "guide_id": "treadmill_beginner",
+      "detail_level": "basic",
+      "category": "cardio"
+    },
+    {
+      "id": "stationary_bike",
+      "names": { "zh-CN": ["固定自行车", "健身车", "动感单车", "功率车"], "en": ["stationary bike", "exercise bike", "spin bike", "upright bike"] },
+      "ocr_keywords": ["EXERCISE BIKE", "STATIONARY BIKE", "SPIN BIKE"],
+      "visual_features": ["固定车架、坐垫和脚踏", "可能有阻力旋钮或控制台", "没有前进车轮", "有直立式、卧式和风扇车等"],
+      "confusable_with": ["elliptical", "rowing_machine"],
+      "guide_id": "stationary_bike_beginner",
+      "detail_level": "basic",
+      "category": "cardio"
+    },
+    {
+      "id": "elliptical",
+      "names": { "zh-CN": ["椭圆机", "太空漫步机", "椭圆训练机"], "en": ["elliptical", "elliptical trainer", "cross trainer"] },
+      "ocr_keywords": ["ELLIPTICAL", "CROSS TRAINER"],
+      "visual_features": ["两个长踏板沿椭圆轨迹运动", "通常有可移动手臂把手", "前方飞轮和控制台", "没有坐垫或座椅"],
+      "confusable_with": ["stationary_bike", "stair_climber"],
+      "guide_id": "elliptical_beginner",
+      "detail_level": "basic",
+      "category": "cardio"
+    },
+    {
+      "id": "rowing_machine",
+      "names": { "zh-CN": ["划船机", "赛艇测功仪", "风阻划船机", "划船器"], "en": ["rowing machine", "rower", "indoor rower", "ergometer"] },
+      "ocr_keywords": ["ROWING MACHINE", "INDOOR ROWER", "ROWER"],
+      "visual_features": ["长滑轨和可滑动座椅", "前方风扇或水箱以及拉把", "双脚踏板和固定带", "常见电子计数显示屏"],
+      "confusable_with": ["seated_row", "stationary_bike"],
+      "guide_id": "rowing_machine_beginner",
+      "detail_level": "basic",
+      "category": "cardio"
+    },
+    {
+      "id": "stair_climber",
+      "names": { "zh-CN": ["爬楼机", "登山机", "楼梯机", "踏步机"], "en": ["stair climber", "stairmaster", "stepper"] },
+      "ocr_keywords": ["STAIR CLIMBER", "STAIRMILL", "STEPPER"],
+      "visual_features": ["连续台阶或上下运动踏板", "两侧扶手和控制台", "无坐垫", "大型机型有旋转楼梯"],
+      "confusable_with": ["elliptical", "treadmill"],
+      "guide_id": "stair_climber_beginner",
+      "detail_level": "basic",
+      "category": "cardio"
+    }
+  ]
+}

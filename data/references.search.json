@@ -1,0 +1,2457 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-30",
+  "references": [
+    {
+      "equipment_id": "leg_press",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "leg_press_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“腿举机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E8%85%BF%E4%B8%BE%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "leg_press",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "leg_press_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“leg press machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=leg%20press%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "leg_press",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "leg_press_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“腿举机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E8%85%BF%E4%B8%BE%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "hack_squat",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "hack_squat_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“哈克深蹲机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%93%88%E5%85%8B%E6%B7%B1%E8%B9%B2%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "hack_squat",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "hack_squat_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“hack squat machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=hack%20squat%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "hack_squat",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "hack_squat_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“哈克深蹲机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%93%88%E5%85%8B%E6%B7%B1%E8%B9%B2%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "lat_pulldown",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "lat_pulldown_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“高位下拉机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E9%AB%98%E4%BD%8D%E4%B8%8B%E6%8B%89%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "lat_pulldown",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "lat_pulldown_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“lat pulldown machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=lat%20pulldown%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "lat_pulldown",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "lat_pulldown_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“高位下拉机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E9%AB%98%E4%BD%8D%E4%B8%8B%E6%8B%89%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "seated_chest_press",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "seated_chest_press_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“坐姿推胸机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%9D%90%E5%A7%BF%E6%8E%A8%E8%83%B8%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "seated_chest_press",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "seated_chest_press_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“chest press machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=chest%20press%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "seated_chest_press",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "seated_chest_press_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“坐姿推胸机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%9D%90%E5%A7%BF%E6%8E%A8%E8%83%B8%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "seated_row",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "seated_row_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“坐姿划船机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%9D%90%E5%A7%BF%E5%88%92%E8%88%B9%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "seated_row",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "seated_row_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“seated row machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=seated%20row%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "seated_row",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "seated_row_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“坐姿划船机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%9D%90%E5%A7%BF%E5%88%92%E8%88%B9%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "shoulder_press",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "shoulder_press_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“肩推机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E8%82%A9%E6%8E%A8%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "shoulder_press",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "shoulder_press_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“shoulder press machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=shoulder%20press%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "shoulder_press",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "shoulder_press_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“肩推机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E8%82%A9%E6%8E%A8%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "leg_extension",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "leg_extension_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“腿屈伸机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E8%85%BF%E5%B1%88%E4%BC%B8%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "leg_extension",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "leg_extension_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“leg extension machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=leg%20extension%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "leg_extension",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "leg_extension_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“腿屈伸机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E8%85%BF%E5%B1%88%E4%BC%B8%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "leg_curl",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "leg_curl_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“腿弯举机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E8%85%BF%E5%BC%AF%E4%B8%BE%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "leg_curl",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "leg_curl_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“leg curl machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=leg%20curl%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "leg_curl",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "leg_curl_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“腿弯举机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E8%85%BF%E5%BC%AF%E4%B8%BE%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "smith_machine",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "smith_machine_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“史密斯架 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%8F%B2%E5%AF%86%E6%96%AF%E6%9E%B6%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "smith_machine",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "smith_machine_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“smith machine machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=smith%20machine%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "smith_machine",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "smith_machine_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“史密斯架 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%8F%B2%E5%AF%86%E6%96%AF%E6%9E%B6%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "cable_crossover",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "cable_crossover_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“龙门架 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E9%BE%99%E9%97%A8%E6%9E%B6%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "cable_crossover",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "cable_crossover_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“cable crossover machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=cable%20crossover%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "cable_crossover",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "cable_crossover_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“龙门架 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E9%BE%99%E9%97%A8%E6%9E%B6%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "assisted_pullup",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "assisted_pullup_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“助力引体向上机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%8A%A9%E5%8A%9B%E5%BC%95%E4%BD%93%E5%90%91%E4%B8%8A%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "assisted_pullup",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "assisted_pullup_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“assisted pull-up machine machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=assisted%20pull-up%20machine%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "assisted_pullup",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "assisted_pullup_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“助力引体向上机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%8A%A9%E5%8A%9B%E5%BC%95%E4%BD%93%E5%90%91%E4%B8%8A%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "pec_deck",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "pec_deck_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“蝴蝶机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E8%9D%B4%E8%9D%B6%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "pec_deck",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "pec_deck_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“pec deck machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=pec%20deck%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "pec_deck",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "pec_deck_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“蝴蝶机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E8%9D%B4%E8%9D%B6%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "rear_delt",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "rear_delt_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“反向蝴蝶机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%8F%8D%E5%90%91%E8%9D%B4%E8%9D%B6%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "rear_delt",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "rear_delt_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“rear delt machine machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=rear%20delt%20machine%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "rear_delt",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "rear_delt_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“反向蝴蝶机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%8F%8D%E5%90%91%E8%9D%B4%E8%9D%B6%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "lateral_raise",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "lateral_raise_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“侧平举机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E4%BE%A7%E5%B9%B3%E4%B8%BE%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "lateral_raise",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "lateral_raise_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“lateral raise machine machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=lateral%20raise%20machine%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "lateral_raise",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "lateral_raise_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“侧平举机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E4%BE%A7%E5%B9%B3%E4%B8%BE%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "biceps_curl_machine",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "biceps_curl_machine_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“二头弯举机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E4%BA%8C%E5%A4%B4%E5%BC%AF%E4%B8%BE%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "biceps_curl_machine",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "biceps_curl_machine_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“biceps curl machine machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=biceps%20curl%20machine%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "biceps_curl_machine",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "biceps_curl_machine_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“二头弯举机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E4%BA%8C%E5%A4%B4%E5%BC%AF%E4%B8%BE%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "triceps_extension_machine",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "triceps_extension_machine_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“三头下压训练器 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E4%B8%89%E5%A4%B4%E4%B8%8B%E5%8E%8B%E8%AE%AD%E7%BB%83%E5%99%A8%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "triceps_extension_machine",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "triceps_extension_machine_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“triceps extension machine machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=triceps%20extension%20machine%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "triceps_extension_machine",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "triceps_extension_machine_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“三头下压训练器 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E4%B8%89%E5%A4%B4%E4%B8%8B%E5%8E%8B%E8%AE%AD%E7%BB%83%E5%99%A8%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "ab_crunch",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "ab_crunch_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“卷腹机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%8D%B7%E8%85%B9%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "ab_crunch",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "ab_crunch_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“ab crunch machine machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=ab%20crunch%20machine%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "ab_crunch",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "ab_crunch_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“卷腹机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%8D%B7%E8%85%B9%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "back_extension",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "back_extension_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“罗马椅 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E7%BD%97%E9%A9%AC%E6%A4%85%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "back_extension",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "back_extension_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“back extension machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=back%20extension%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "back_extension",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "back_extension_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“罗马椅 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E7%BD%97%E9%A9%AC%E6%A4%85%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "rotary_torso",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "rotary_torso_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“转体训练器 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E8%BD%AC%E4%BD%93%E8%AE%AD%E7%BB%83%E5%99%A8%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "rotary_torso",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "rotary_torso_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“rotary torso machine machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=rotary%20torso%20machine%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "rotary_torso",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "rotary_torso_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“转体训练器 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E8%BD%AC%E4%BD%93%E8%AE%AD%E7%BB%83%E5%99%A8%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "hip_abduction",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "hip_abduction_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“髋外展机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E9%AB%8B%E5%A4%96%E5%B1%95%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "hip_abduction",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "hip_abduction_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“hip abduction machine machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=hip%20abduction%20machine%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "hip_abduction",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "hip_abduction_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“髋外展机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E9%AB%8B%E5%A4%96%E5%B1%95%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "hip_adduction",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "hip_adduction_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“髋内收机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E9%AB%8B%E5%86%85%E6%94%B6%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "hip_adduction",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "hip_adduction_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“hip adduction machine machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=hip%20adduction%20machine%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "hip_adduction",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "hip_adduction_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“髋内收机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E9%AB%8B%E5%86%85%E6%94%B6%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "glute_kickback",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "glute_kickback_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“臀后踢训练器 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E8%87%80%E5%90%8E%E8%B8%A2%E8%AE%AD%E7%BB%83%E5%99%A8%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "glute_kickback",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "glute_kickback_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“glute kickback machine machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=glute%20kickback%20machine%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "glute_kickback",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "glute_kickback_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“臀后踢训练器 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E8%87%80%E5%90%8E%E8%B8%A2%E8%AE%AD%E7%BB%83%E5%99%A8%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "calf_raise",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "calf_raise_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“提踵机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E6%8F%90%E8%B8%B5%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "calf_raise",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "calf_raise_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“calf raise machine machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=calf%20raise%20machine%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "calf_raise",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "calf_raise_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“提踵机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E6%8F%90%E8%B8%B5%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "adjustable_bench",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "adjustable_bench_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“可调训练凳 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%8F%AF%E8%B0%83%E8%AE%AD%E7%BB%83%E5%87%B3%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "adjustable_bench",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "adjustable_bench_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“adjustable bench machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=adjustable%20bench%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "adjustable_bench",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "adjustable_bench_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“可调训练凳 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%8F%AF%E8%B0%83%E8%AE%AD%E7%BB%83%E5%87%B3%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "flat_bench",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "flat_bench_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“平凳 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%B9%B3%E5%87%B3%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "flat_bench",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "flat_bench_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“flat bench machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=flat%20bench%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "flat_bench",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "flat_bench_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“平凳 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%B9%B3%E5%87%B3%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "dumbbell",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "dumbbell_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“哑铃 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%93%91%E9%93%83%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "dumbbell",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "dumbbell_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“dumbbell machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=dumbbell%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "dumbbell",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "dumbbell_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“哑铃 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%93%91%E9%93%83%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "barbell",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "barbell_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“杠铃 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E6%9D%A0%E9%93%83%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "barbell",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "barbell_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“barbell machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=barbell%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "barbell",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "barbell_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“杠铃 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E6%9D%A0%E9%93%83%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "ez_curl_bar",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "ez_curl_bar_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“EZ 曲杆 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=EZ%20%E6%9B%B2%E6%9D%86%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "ez_curl_bar",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "ez_curl_bar_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“EZ bar machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=EZ%20bar%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "ez_curl_bar",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "ez_curl_bar_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“EZ 曲杆 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=EZ%20%E6%9B%B2%E6%9D%86%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "kettlebell",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "kettlebell_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“壶铃 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%A3%B6%E9%93%83%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "kettlebell",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "kettlebell_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“kettlebell machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=kettlebell%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "kettlebell",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "kettlebell_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“壶铃 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%A3%B6%E9%93%83%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "weight_plate",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "weight_plate_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“杠铃片 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E6%9D%A0%E9%93%83%E7%89%87%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "weight_plate",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "weight_plate_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“weight plate machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=weight%20plate%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "weight_plate",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "weight_plate_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“杠铃片 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E6%9D%A0%E9%93%83%E7%89%87%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "medicine_ball",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "medicine_ball_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“药球 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E8%8D%AF%E7%90%83%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "medicine_ball",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "medicine_ball_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“medicine ball machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=medicine%20ball%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "medicine_ball",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "medicine_ball_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“药球 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E8%8D%AF%E7%90%83%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "stability_ball",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "stability_ball_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“健身球 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%81%A5%E8%BA%AB%E7%90%83%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "stability_ball",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "stability_ball_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“stability ball machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=stability%20ball%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "stability_ball",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "stability_ball_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“健身球 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%81%A5%E8%BA%AB%E7%90%83%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "ab_wheel",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "ab_wheel_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“健腹轮 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%81%A5%E8%85%B9%E8%BD%AE%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "ab_wheel",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "ab_wheel_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“ab wheel machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=ab%20wheel%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "ab_wheel",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "ab_wheel_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“健腹轮 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%81%A5%E8%85%B9%E8%BD%AE%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "battle_rope",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "battle_rope_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“战绳 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E6%88%98%E7%BB%B3%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "battle_rope",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "battle_rope_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“battle rope machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=battle%20rope%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "battle_rope",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "battle_rope_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“战绳 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E6%88%98%E7%BB%B3%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "trap_bar",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "trap_bar_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“六角杠铃 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%85%AD%E8%A7%92%E6%9D%A0%E9%93%83%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "trap_bar",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "trap_bar_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“trap bar machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=trap%20bar%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "trap_bar",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "trap_bar_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“六角杠铃 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%85%AD%E8%A7%92%E6%9D%A0%E9%93%83%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "power_rack",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "power_rack_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“深蹲架 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E6%B7%B1%E8%B9%B2%E6%9E%B6%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "power_rack",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "power_rack_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“power rack machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=power%20rack%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "power_rack",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "power_rack_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“深蹲架 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E6%B7%B1%E8%B9%B2%E6%9E%B6%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "pull_up_bar",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "pull_up_bar_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“引体向上杆 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%BC%95%E4%BD%93%E5%90%91%E4%B8%8A%E6%9D%86%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "pull_up_bar",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "pull_up_bar_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“pull-up bar machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=pull-up%20bar%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "pull_up_bar",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "pull_up_bar_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“引体向上杆 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%BC%95%E4%BD%93%E5%90%91%E4%B8%8A%E6%9D%86%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "dip_station",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "dip_station_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“双杠臂屈伸架 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%8F%8C%E6%9D%A0%E8%87%82%E5%B1%88%E4%BC%B8%E6%9E%B6%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "dip_station",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "dip_station_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“dip station machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=dip%20station%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "dip_station",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "dip_station_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“双杠臂屈伸架 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%8F%8C%E6%9D%A0%E8%87%82%E5%B1%88%E4%BC%B8%E6%9E%B6%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "treadmill",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "treadmill_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“跑步机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E8%B7%91%E6%AD%A5%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "treadmill",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "treadmill_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“treadmill machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=treadmill%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "treadmill",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "treadmill_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“跑步机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E8%B7%91%E6%AD%A5%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "stationary_bike",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "stationary_bike_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“固定自行车 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%9B%BA%E5%AE%9A%E8%87%AA%E8%A1%8C%E8%BD%A6%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "stationary_bike",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "stationary_bike_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“stationary bike machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=stationary%20bike%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "stationary_bike",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "stationary_bike_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“固定自行车 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%9B%BA%E5%AE%9A%E8%87%AA%E8%A1%8C%E8%BD%A6%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "elliptical",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "elliptical_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“椭圆机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E6%A4%AD%E5%9C%86%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "elliptical",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "elliptical_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“elliptical machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=elliptical%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "elliptical",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "elliptical_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“椭圆机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E6%A4%AD%E5%9C%86%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "rowing_machine",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "rowing_machine_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“划船机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E5%88%92%E8%88%B9%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "rowing_machine",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "rowing_machine_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“rowing machine machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=rowing%20machine%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "rowing_machine",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "rowing_machine_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“划船机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E5%88%92%E8%88%B9%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    },
+    {
+      "equipment_id": "stair_climber",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "stair_climber_bilibili_search",
+      "type": "search",
+      "platform": "bilibili",
+      "title": "在 B 站搜索“爬楼机 使用教程”（搜索入口）",
+      "url": "https://search.bilibili.com/all?keyword=%E7%88%AC%E6%A5%BC%E6%9C%BA%20%E5%99%A8%E6%A2%B0%20%E4%BD%BF%E7%94%A8%20%E6%95%99%E7%A8%8B"
+    },
+    {
+      "equipment_id": "stair_climber",
+      "language": "en",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "stair_climber_youtube_search",
+      "type": "search",
+      "platform": "youtube",
+      "title": "在 YouTube 搜索“stair climber machine setup”（搜索入口）",
+      "url": "https://www.youtube.com/results?search_query=stair%20climber%20machine%20setup%20how%20to%20use"
+    },
+    {
+      "equipment_id": "stair_climber",
+      "language": "zh-CN",
+      "covers": [
+        "overview",
+        "setup",
+        "movement"
+      ],
+      "verified": false,
+      "verified_at": null,
+      "http_status": null,
+      "is_search_entry": true,
+      "notes": "动态搜索入口；不是已核实的具体视频。搜索结果可能包含错误或不适合新手的内容，请核对器械型号和来源。",
+      "id": "stair_climber_web_search",
+      "type": "search",
+      "platform": "web",
+      "title": "搜索“爬楼机 说明书 使用方法”（网页搜索入口）",
+      "url": "https://www.bing.com/search?q=%E7%88%AC%E6%A5%BC%E6%9C%BA%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20%E4%BD%BF%E7%94%A8%E6%96%B9%E6%B3%95"
+    }
+  ]
+}
