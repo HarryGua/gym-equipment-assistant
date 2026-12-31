@@ -12,7 +12,7 @@
 
 > 数据来自“健身器械 AI 助手 / Gym Equipment Assistant”项目贡献者，2026，CC BY 4.0；如修改请注明变更。
 
-项目仓库公开后，应同时补充实际仓库 URL。若使用了特定版本，请保留 `schema_version`、`version`、`updated_at` 或提交哈希，并说明是否修改。
+公开仓库：<https://github.com/HarryGua/gym-equipment-assistant>。若使用了特定版本，请保留 `schema_version`、`version`、`updated_at` 或提交哈希，并说明是否修改。
 
 ## 不包含在本数据许可中的内容
 
