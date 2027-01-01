@@ -1,5 +1,6 @@
 # 健身器械助手开发约定
 
+- 用户要求安装本项目或发来仓库地址时，优先读取并执行根目录 `INSTALL.md`，不要要求用户复制长提示词，也不要先通读 `docs/` 中的历史方案。
 - 技术栈：TypeScript、Node.js 22、JSON Schema、版本化 JSON、MCP SDK。
 - `core/` 是唯一业务实现；CLI、MCP 和 HTTP 只做参数适配，不复制匹配或指南逻辑。
 - 修改 `data/equipment.json` 后，如涉及完整指南，编辑 `data/guides.full.json`；运行 `node --import tsx scripts/build-data.ts` 重新生成 `guides.json` 和搜索入口，不要手工覆盖生成文件。

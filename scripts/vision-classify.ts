@@ -1,7 +1,26 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { parseArgs } from "node:util";
-import { env, pipeline, type ZeroShotImageClassificationOutput } from "@huggingface/transformers";
 import { EquipmentStore } from "../core/store.js";
+
+interface ClassificationItem {
+  label: string;
+  score: number;
+}
+
+interface VisionClassifier {
+  (image: string, labels: string[]): Promise<ClassificationItem[]>;
+  dispose(): Promise<void>;
+}
+
+interface TransformersModule {
+  env: {
+    cacheDir: string;
+    allowLocalModels: boolean;
+    allowRemoteModels: boolean;
+    remoteHost: string;
+  };
+  pipeline(task: "zero-shot-image-classification", model: string, options: { dtype: "q8" }): Promise<VisionClassifier>;
+}
 
 const { values } = parseArgs({
   args: process.argv.slice(2),
@@ -28,6 +47,16 @@ let images = values.images?.flatMap((value) => value.split(/[,;]/).map((item) =>
 images = images.slice(0, Number(values.limit));
 if (images.length === 0) throw new Error("No images supplied and no image sources found.");
 
+const moduleName = "@huggingface/transformers";
+let transformers: TransformersModule;
+try {
+  transformers = await import(moduleName) as TransformersModule;
+} catch {
+  console.error("本地 CLIP 是可选实验依赖。请先运行：npm install --no-save --no-package-lock @huggingface/transformers@^4.4.0");
+  process.exit(1);
+}
+
+const { env, pipeline } = transformers;
 env.cacheDir = ".models/transformers";
 env.allowLocalModels = true;
 env.allowRemoteModels = true;
@@ -39,7 +68,7 @@ const results = [];
 const cases = [];
 
 for (const image of images) {
-  const output = await classifier(image, labels) as ZeroShotImageClassificationOutput;
+  const output = await classifier(image, labels);
   const top = output.slice(0, 5).map((item) => ({
     equipment_id: labelToId.get(item.label),
     label: item.label,

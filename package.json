@@ -31,7 +31,6 @@
     "zod": "^4.3.5"
   },
   "devDependencies": {
-    "@huggingface/transformers": "^4.4.0",
     "@types/node": "^22.19.0",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"

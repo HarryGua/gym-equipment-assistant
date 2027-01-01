@@ -25,9 +25,12 @@ node --import tsx tests/image-smoke.ts --cases tests/image-cases.json --limit 3
 
 ```powershell
 $env:HF_ENDPOINT="https://hf-mirror.com"  # 仅在 huggingface.co 不可达时使用
+npm install --no-save --no-package-lock "@huggingface/transformers@^4.4.0"
 node --import tsx scripts/vision-classify.ts --images "tests/images/leg-press-001.jpg,tests/images/lat-pulldown-001.jpg,tests/images/chest-press-001.jpg" --limit 3
 node --import tsx tests/image-smoke.ts --cases tests/image-cases.actual.json --limit 3
 ```
+
+该依赖不包含在默认 `npm ci` 中；上述命令只安装到本机 `node_modules`，不修改 `package.json` 或锁文件。
 
 首次运行会下载模型到 `.models/`（已忽略），大小以模型仓库为准。CLIP 的 softmax 分数不是知识库的 `match_score`，也不是经过校准的识别置信度。该实验没有训练或验证专用分类器，结果不能外推到真实场馆。
 

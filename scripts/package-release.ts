@@ -18,7 +18,7 @@ const args = [
   "--exclude=docs/image-smoke-2026-12-30.json",
   "--exclude=docs/vision-results-2026-12-30.json",
   "package.json", "package-lock.json", "tsconfig.json", "Dockerfile", ".dockerignore",
-  "README.md", "LICENSE", "NOTICE", "DATA-LICENSE.md",
+  "README.md", "INSTALL.md", "AGENTS.md", "LICENSE", "NOTICE", "DATA-LICENSE.md",
   "core", "src", "schemas", "data", "scripts", "deploy", "LICENSES", "docs", "configs", "tests",
   "dsh-bundle/package.json", "dsh-bundle/cordis.patch.template.yml", "dsh-bundle/locale",
   "dsh-bundle/docs", "dsh-bundle/icon.svg",
